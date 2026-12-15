@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Milliarium derived data (regenerable, see ADR-0001)
+.milliarium/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
