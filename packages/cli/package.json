@@ -1,0 +1,24 @@
+{
+  "name": "@milliarium/cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*"
+  ],
+  "bin": {
+    "milliarium": "./dist/main.js"
+  },
+  "dependencies": {
+    "@milliarium/core": "workspace:*",
+    "@milliarium/mcp-server": "workspace:*",
+    "commander": "^15.1.0"
+  }
+}
